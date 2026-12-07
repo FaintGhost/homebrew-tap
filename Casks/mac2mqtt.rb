@@ -1,6 +1,6 @@
 cask "mac2mqtt" do
-  version "0.4.18"
-  sha256 "f6efa8bfbe3810c280be576adc3a617018a4b6dff10d6ab3f8cc93ebbcc50622"
+  version "0.5.0"
+  sha256 "c174adee7c68fda0d8488d4b6ff1a29980f21bbba2967271e81860ee776c3082"
 
   url "https://github.com/FaintGhost/mac2mqtt/releases/download/v#{version}/Mac2MQTT-#{version}-universal.dmg"
   name "Mac2MQTT"
